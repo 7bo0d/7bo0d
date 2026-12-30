@@ -1,4 +1,4 @@
-# Hi, I’m Abdallah 👋
+# Hi, I’m Abdallah 
 
 I’m a computer science student in Mosul, Iraq. I build web apps with JavaScript and desktop tools with Python.
 
